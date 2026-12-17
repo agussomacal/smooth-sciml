@@ -9,10 +9,10 @@ PDEs and applications to inverse state estimation.
 
 Two main notebooks (found in `chapters/05-reduced-order-modeling/src/notebooks/`) gather all the experiments:
 
-- `LinearRom.ipynb`
-- `NonLinearRom.ipynb`
+- `LinearROM.ipynb`
+- `NonLinearROM.ipynb`
 
-In `LinearRom.ipynb` you will find numerical experiments to help understand linear reduced order modeling using
+In `LinearROM.ipynb` you will find numerical experiments to help understand linear reduced order modeling using
 the diffusion equation as guiding example. There you will find:
 
 1. The problem setting.
@@ -22,31 +22,31 @@ the diffusion equation as guiding example. There you will find:
 5. How to implement PBDW.
 6. How to solve inverse problems with RB and PBDW.
 
-In `NonLinearRom.ipynb` you will find numerical experiments to understand the need and the effect of using non-linear
+In `NonLinearROM.ipynb` you will find numerical experiments to understand the need and the effect of using non-linear
 spaces to approximate a given manifold. In this case the guiding example is the step function.
 
 To run the notebooks you can navigate from the terminal using
 `cd chapters/05-reduced-order-modeling/src/notebooks/` and after activating the environment (see below *"Setting up environments"*) running
 
 ```bash
-jupyter-lab LinearRom.ipynb
+jupyter-lab LinearROM.ipynb
 ```
 
 or
 
 ```bash
-jupyter-lab NonLinearRom.ipynb
+jupyter-lab NonLinearROM.ipynb
 ```
 
 ## 📊 Figures
 
-Run scripts in `src/MakeFigures/` to generate chapter figures. From the repo main folder (after activating environment)
+Run scripts in `chapters/05-reduced-order-modeling/src/MakeFigures/` to generate chapter figures. From the chapter main folder - `cd chapters/05-reduced-order-modeling` - (after activating environment)
 run in the terminal:
 
-- `python chapters/05-reduced-order-modeling/src/MakeFigures/diffusion_convergence_rates.py`
-- `python chapters/05-reduced-order-modeling/src/MakeFigures/example_of_diffusion.py`
-- `python chapters/05-reduced-order-modeling/src/MakeFigures/example_of_transport.py`
-- `python chapters/05-reduced-order-modeling/src/MakeFigures/inverse_problem.py`
+- `python src/MakeFigures/diffusion_convergence_rates.py`
+- `python src/MakeFigures/example_of_diffusion.py`
+- `python src/MakeFigures/example_of_transport.py`
+- `python src/MakeFigures/inverse_problem.py`
 
 ## 💻 Core Code
 
@@ -55,7 +55,7 @@ Shared utilities and implementations in `src/lib/` for the finite element method
 ## ⚙️ Requirements
 
 - Python ≥ 3.12
-- `pyproject.toml` configured with workspace subproject for chapter dependencies
+- `pyproject.toml` for chapter dependencies using uv
 - `requirements.txt` provided for venv/virtualenv compatibility
 - Tested with `uv` package manager
 
@@ -63,7 +63,7 @@ Shared utilities and implementations in `src/lib/` for the finite element method
 
 Requires **Python >= 3.12** to work with **jax>=0.5.0**.
 
-Create virtual environment, here are some alternative ways
+To create the virtual environment for the chapter fFirst navigate to the chapter's folder (if you are in the repository root write in the command line: `cd chapters/05-reduced-order-modeling`).
 
 ### Using `uv`
 

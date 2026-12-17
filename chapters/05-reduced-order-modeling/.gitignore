@@ -1,0 +1,4 @@
+# Chapter specific files to ignore
+/Data
+/Results
+/figures
